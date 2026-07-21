@@ -1,5 +1,6 @@
-# backend is its own git repository, tracked separately
+# backend and frontend are their own git repositories, tracked separately
 backend/
+frontend/
 
 # Python
 __pycache__/
